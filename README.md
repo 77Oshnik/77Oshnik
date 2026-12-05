@@ -59,6 +59,3 @@
   <img src="https://streak-stats.demolab.com/?user=77oshnik&theme=dracula&border_radius=5" width="70%" alt="contribution streak" />
 </p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=77oshnik&label=Profile%20views&color=0e75b6&style=flat" alt="profile views" />
-</p>
