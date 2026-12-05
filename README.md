@@ -14,23 +14,15 @@
  
 <div align="center">
  
-🔭 **Currently working on:** [LMS](https://lms-change-networks-v2.vercel.app/)
- 
-🌱 **Currently learning:** Data Structures and Algorithms
+🌱 **Currently learning:** Advance Backend Concept and System Design
  
 📫 **Reach me at:** tiwarioshnikdeep@gmail.com
  
 📄 **My experiences:** [Resume](https://drive.google.com/file/d/1T8K3r5wR67eMCJgGkwBo9cmmWZnvI6LG/view?usp=sharing)
  
 </div>
- 
-###
- 
-<div align="center">
-  <img src="https://i.pinimg.com/originals/90/70/32/9070324cdfc07c68d60eed0c39e77573.gif" width="100%" alt="animated gif" />
-</div>
- 
-###
+
+
  
 <h3 align="center">🛠️ Languages and Tools</h3>
  
